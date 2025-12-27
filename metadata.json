@@ -1,0 +1,7 @@
+{
+  "name": "LifeFlow Tracker",
+  "description": "A comprehensive personal dashboard for tracking habits, progress, goals, and finances with AI-driven insights.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}

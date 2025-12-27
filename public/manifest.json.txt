@@ -1,0 +1,13 @@
+{
+  "name": "TRACK AI",
+  "short_name": "TRACK AI",
+  "start_url": "/",
+  "display": "standalone",
+  "icons": [
+    {
+      "src": "/logo.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
